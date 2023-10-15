@@ -10,7 +10,7 @@ Facharbeit
 
 Verteidigung
 
-(https://pitch.com/public/d2ed3235-6a92-44ad-87a9-80b27733ebaa)
+https://pitch.com/public/d2ed3235-6a92-44ad-87a9-80b27733ebaa
 
 Zusammenfassung
 
